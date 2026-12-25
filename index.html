@@ -1,0 +1,140 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Shubham Kale</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#191319;color:#fff8eb;font:16px Arial,sans-serif}body,h1,h2,p{margin:0}video,.shade{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 48%;pointer-events:none}.shade{background:linear-gradient(90deg,#110d19a6,transparent 74%),linear-gradient(#100d1c61,transparent 26%,transparent 68%,#100b13b0);box-shadow:inset 0 0 0 100vmax rgba(18,12,19,var(--dim,0))}header,nav,a,.bottom,button,.tag,.links{display:flex;align-items:center}header,.bottom{justify-content:space-between;left:5%;right:5%;position:fixed;z-index:3}header{top:0;height:100px}header:before{content:"";position:absolute;inset:0 -6% -25%;background:linear-gradient(#100c16ea,transparent);opacity:var(--fade,0);z-index:-1;pointer-events:none}nav{gap:3vw}a,button{color:inherit;text-decoration:none;gap:9px;font-size:15px}a:hover,summary:hover,nav .active{color:#ffbc87}svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.logo{width:63px}.bottom{position:absolute;bottom:5%}button,.circle{background:#21152424;border:1px solid #fff7;width:43px;height:43px;border-radius:50%;justify-content:center;display:grid;place-items:center;cursor:pointer}button:hover,.circle:hover{background:#fff2}section{min-height:100svh;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:125px 10% 90px}#home{padding-block:100px}.tag,.bottom a{font:12px monospace;letter-spacing:2px;text-transform:uppercase}.tag{gap:8px;color:#ffd3ae}h1,h2{font:normal clamp(64px,8.65vw,160px)/1.06 Georgia,serif;letter-spacing:-.06em;margin:20px 0}p{font-size:clamp(18px,1.48vw,25px);line-height:1.55;max-width:28em;color:#fff9f2ed}.links{gap:25px;margin-top:30px}.links a{border-bottom:1px solid #fff7;padding-bottom:6px}.links span,header span{font-size:19px}h2{font-size:clamp(46px,6vw,100px);margin-bottom:36px}article,details{width:min(600px,90%);border-top:1px solid #fff4;padding:20px 0}h3,summary{font:normal 26px Georgia;margin:0 0 9px}article p,details p{font-size:17px;color:#eee2da}summary{cursor:pointer;list-style:none}summary:after{content:"+";float:right}details[open] summary:after{content:"−"}details p{margin-top:18px}.trail{position:fixed;height:70vh;width:23vw;right:4%;top:17%;opacity:var(--fade,0);pointer-events:none;color:#ffd4a5}.menu{display:none}
+@media(max-width:760px){header{height:78px}.logo{width:48px}nav{display:none;position:absolute;top:70px;background:#231923fa;padding:25px;width:100%;gap:24px;border-radius:12px}nav.show,.menu{display:flex}nav.show{flex-direction:column;align-items:start}header>a:nth-last-child(2){margin-left:auto;margin-right:18px}section{padding:100px 7% 70px}h1{font-size:14.2vw}h2{font-size:11vw}p{font-size:17px;max-width:95%}.trail{width:10%;right:1%}.shade{background:linear-gradient(0deg,#130c1abd,#1b102570 63%,#22142540)}video{object-position:50% 48%}#home{justify-content:flex-end;padding-bottom:21svh}.bottom{left:7%;right:7%}summary,h3{font-size:22px}.links{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+video{height:120%;transform:translate3d(0,var(--pan,0px),0);will-change:transform}
+.shade{background:linear-gradient(90deg,#100b19ac,transparent 80%),linear-gradient(#100c1b80,transparent 35%,#130c1840 65%,#120d1cb0)}
+@media(max-width:760px){.shade{background:linear-gradient(#140e1c77,#150e2055 28%,#160d1c99 60%,#0c0816bb)}}
+@media(prefers-reduced-motion:reduce){video{height:100%;transform:none}}
+section:not(#home){padding-inline:8% 24%}
+article{width:100%;max-width:860px}article p{max-width:40em}article a{color:#ffd3ae;margin-top:14px}
+article:has(img){display:grid;grid-template-columns:1.15fr 1fr;column-gap:5%;align-content:center;grid-template-rows:1fr auto auto 1fr}
+article:has(img) h3{grid-row:2}article:has(img) p{grid-row:3}article:has(img) a{grid-row:4;align-self:start}
+article img{grid-column:2;grid-row:1/5;width:100%;align-self:center;cursor:zoom-in;border-radius:6px;max-height:400px;object-fit:cover}
+dialog{background:transparent;padding:0;border:none;cursor:zoom-out}dialog::backdrop{background:#0c0815e8}dialog img{display:block;max-width:90vw;max-height:88vh}
+#writing h3 a{font:inherit;color:inherit;margin:0;justify-content:space-between}#writing h3 a:after{content:'↗';color:#ffc190}#writing h3 a:hover{color:#ffc190}
+@media(max-width:760px){section:not(#home){padding-inline:7% 13%}article:has(img){display:block}article img{margin-top:18px;max-height:none}}
+
+#home p{max-width:30em;text-wrap:pretty}
+.album{display:grid;width:100%;max-width:1050px;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:50px 0}
+.choices button{display:flex;justify-content:flex-start;border:none;border-radius:0;background:none;width:100%;height:auto;padding:14px 0;color:#e5d7cf;font:clamp(21px,2.2vw,35px)/1.2 Georgia,serif;letter-spacing:-.035em;text-align:left;transition:color .35s,transform .35s}
+.choices button[aria-pressed=true],.choices button:hover{color:#ffc38d;transform:translateX(8px)}
+.choices button:before{content:'';width:7px;height:7px;flex:none;border-radius:50%;background:currentColor;opacity:0}
+.choices button[aria-pressed=true]:before{opacity:1}
+.choices img{width:1.65em;flex:none;transform:rotate(8deg)}
+.deck{width:min(23vw,340px,36vh);aspect-ratio:3/4;position:relative;margin:auto;touch-action:pan-y;perspective:1200px;isolation:isolate}
+.print,.print:hover{position:absolute;inset:0;display:block;width:100%;height:100%;background:#fff7e7;border:none;padding:2.6% 2.6% 8%;border-radius:4px;box-shadow:0 15px 38px #09061180;transform:translate(21%,-4%) rotate(12deg) scale(.94);transition:transform .65s cubic-bezier(.21,.72,.21,1);z-index:1}
+.print img{width:100%;height:100%;display:block;object-fit:cover;pointer-events:none}
+.print.front{transform:translate(-10%,3%) rotate(-6deg);z-index:2}
+.deck:hover .print:not(.front){transform:translate(31%,-7%) rotate(16deg) scale(.96)}
+.deck:hover .front{transform:translate(-14%,1%) rotate(-9deg) scale(1.03)}
+#experience article img,#built article img{border:8px solid #fff7e7;border-bottom-width:24px;border-radius:3px;box-shadow:0 14px 28px #0006,9px 10px #dfceb8;transform:rotate(4deg);transition:transform .45s}
+#experience article img:hover,#built article img:hover{transform:rotate(0) scale(1.05)}
+@media(max-width:960px){.album{grid-template-columns:1fr;gap:46px;padding:0 0 40px}.deck{width:min(46vw,280px,34vh)}.choices button{font-size:clamp(18px,4.9vw,27px);padding:7px 0}.choices img{width:1.45em}#love h2{margin-bottom:18px}}
+@media(prefers-reduced-motion:no-preference){
+.deck{transform:translateY(var(--drift)) scale(var(--push))}
+#experience article img,#built article img{translate:0 var(--lift,0px)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.cv{padding:26px 0}.cv strong,.cv time{display:inline-block;font:15px/1.6 Arial;color:#ffd3ae}.cv time{color:#e2d7cd;margin-left:16px;font-size:14px}
+.cv ul{max-width:68ch;padding-left:1.1em;margin:12px 0 0}.cv li{line-height:1.55;color:#f4ebe5;margin-top:7px;padding-left:4px}.cv li::marker{color:#f4b885}
+.cv:has(img){grid-template-columns:1.7fr 1fr;grid-template-rows:auto;align-items:center}.cv:has(img) img{grid-row:1}.cv:has(img) a{display:inline-flex}
+@media(max-width:760px){.cv time{display:block;margin:0}.cv:has(img){display:block}.cv img{max-width:85%;margin:26px auto 0}}
+.bottom{left:auto}
+.brand{display:flex;align-items:center;gap:13px}
+.brand:before{content:"";flex:none;width:46px;height:46px;border-radius:10px;background:#fffaf2 var(--mark) center/contain no-repeat}
+@media(max-width:760px){.brand:before{width:38px;height:38px}}
+</style>
+<video muted loop playsinline poster="az.jpg" src="sunset.mp4"></video><div class=shade></div>
+<header><a href="#home" aria-label="Home"><svg class=logo viewBox="0 0 68 44"><path d="M2 37 23 10 42 37H2M33 24 43 15 65 37H42M15 21l8-3 6 3"/><circle cx="51" cy="9" r="6" fill="#ffb681" stroke="none"/></svg></a>
+<nav><a href="#experience">Experience</a><a href="#built">Things I’ve built</a><a href="#love">Things I love</a><a href="#writing">Things I’ve written</a></nav>
+<a href="mailto:skale072007@gmail.com">Get in touch <span>↗</span></a><button class=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
+<svg class=trail viewBox="0 0 240 600" preserveAspectRatio="none"><path id=route d="M170 590 C245 510 10 480 72 405 S230 300 155 220 S10 110 114 12" stroke-dasharray="4 8"/><g fill="#251924"><circle cx="170" cy="590" r="6"/><circle cx="72" cy="405" r="6"/><circle cx="155" cy="220" r="6"/><circle cx="114" cy="12" r="6"/></g><circle id=dot r="8" fill="currentColor"/></svg>
+<section id=home>
+<h1>Shubham Kale</h1>
+<p>sophomore from JHU studying applied math &amp; stats. hodson trust scholar. i enjoy solving problems within healthcare and consumer products. my core principle is to learn &amp; do things with joy and live life intentionally.</p>
+<div class=links><a href="https://github.com/skale07">GitHub <span>↗</span></a><a href="mailto:skale072007@gmail.com">Email <span>↗</span></a></div>
+<div class=bottom><button id=play aria-label="Pause background">Ⅱ</button></div></section>
+<section id=experience><div class=tag>01 / 04</div><h2>Experience</h2>
+<article class="cv"><div><h3 class="brand" style="--mark:url(nxtcure.png)">NxtCure Labs (Y Combinator F26)</h3><strong>First Technical Hire</strong><time>Oct 2026 – Present</time><ul><li>Built the trial-matching service to evaluate eligibility criteria against FHIR records with passage-level evidence. Achieved 81% agreement with clinician labels on the NCBI TrialGPT benchmark.</li><li>Built the retrieval layer (knowledge graph plus vector search), lifting quality from 0.47 to 0.93 nDCG (+98%) at under $0.10 per run.</li></ul></div></article>
+<article class="cv"><div><h3 class="brand" style="--mark:url(intelehealth.png)">Intelehealth</h3><strong>Applied AI Researcher</strong><time>Sep 2025 – Present</time><ul><li>Train in-house agents on the Harbor framework across 250 use cases. Achieved 87% guideline coverage against 65% for GPT-5.</li><li>Built the evaluation framework for a copilot running in production across 4 clinics serving 40,000 patients.</li></ul></div></article>
+<article class="cv"><div><h3>Summer Atlantic Capital LLC &amp; SAC Nexus</h3><strong>Software Engineer, Product Development Team</strong><time>Jun – Sep 2026</time><ul><li>Built the ingestion and ranking stack behind 4 financial-risk workflows, taking a 45-minute review to 15–20 minutes and recovering about $200K/year of analyst capacity.</li></ul></div></article>
+<article class="cv"><div><h3>Open Health Intelligence (ClarityAtlas)</h3><strong>Co-Founder &amp; Technical Lead</strong><time>Sep 2025 – May 2026</time><ul><li>Sole engineer on a 300+ student pilot. Built the SwiftUI client, Postgres schema, and serverless functions for a sleep-estimation model using passive phone signals.</li><li>Raised $75K and presented to JHU President Ron Daniels and Data Science &amp; AI Institute leadership.</li></ul></div><img loading="lazy" src="hopkins.webp" alt="Our team with Johns Hopkins President Ron Daniels"></article>
+</section>
+<section id=built><div class=tag>02 / 04</div><h2>Things I’ve built</h2>
+<article class="cv"><div><h3 class="brand" style="--mark:url(zfellows.png)">tSearch · Z Fellows</h3><strong>Engineer, tSearch (Talent Discovery Engine)</strong><time>2026</time><ul><li>Shipped a working MVP in 4 days, iterating directly with the Z Fellows team including Cory Levy and Grace Kasten.</li><li>Built 2,000+ founder profiles into a navigable Neo4j graph through a rate-limited ingestion pipeline with identity resolution. Scored profiles using rubric-driven LLM judges with citations for each score.</li></ul><a href="https://github.com/skale07/tSearch">View tSearch on GitHub ↗</a></div></article>
+<article class="cv"><div><h3>Dispatch</h3><strong>TypeScript, Playwright, React, AWS</strong><time>2026</time><ul><li>Built a live Chromium orchestration agent with a deterministic form filler driven by an LLM navigator that traverses inconsistent DOM structures.</li><li>Debugged through headed Chromium sessions against a sandbox of scraped real pages to separate model failure from code failure.</li></ul><a href="https://app.dispatch-co.com/">Open Dispatch ↗</a></div></article>
+</section>
+<section id=love><div class=tag>03 / 04</div><h2>Things I love</h2>
+<div class="album">
+<div class="choices">
+<button aria-pressed="true">travelling/hiking</button>
+<button aria-pressed="false">basketball/the Phoenix Suns<img src="phoenix-suns.svg" alt=""></button>
+</div>
+<div class="deck">
+<button class="print front" aria-label="Show basketball photo"><img src="switzerland.webp" alt="Swiss mountains framed by evergreens"></button>
+<button class="print" aria-label="Show travel photo"><img src="suns.webp" alt="Player introductions at a Phoenix Suns game"></button>
+</div></div></section>
+<section id=writing><div class=tag>04 / 04</div><h2>Things I’ve written</h2>
+<article><h3><a href="https://skale072007.substack.com/p/the-time-i-met-a-monk">The time I met a monk</a></h3><p>August 25 · A conversation that changed me.</p></article>
+<article><h3><a href="https://skale072007.substack.com/p/shedding-light-to-current-issues">Shedding light to current issues within the research enterprise</a></h3><p>August 19 · What I learned from talking to more than 30 researchers across the country.</p></article>
+<article><h3><a href="https://skale072007.substack.com/p/a-synthesis-on-the-history-of-scientific">A synthesis on the history of scientific inquiry</a></h3><p>August 9 · A look at the history of science from my perspective as a Hopkins student.</p></article>
+<a href="https://skale072007.substack.com/archive">Browse my Substack ↗</a><div class=links><a href="#home">Back to the top ↑</a></div></section>
+<dialog aria-label="Photo viewer"><img alt=""></dialog>
+<script>
+const viewer=document.querySelector('dialog')
+document.querySelectorAll('article img').forEach(img=>{
+ img.tabIndex=0;img.setAttribute('role','button')
+ img.onclick=()=>{viewer.firstChild.src=img.src;viewer.firstChild.alt=img.alt;viewer.showModal()}
+ img.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();img.click()}}
+})
+viewer.onclick=()=>viewer.close()
+
+const q=s=>document.querySelector(s),v=q('video'),btn=q('#play'),nav=q('nav'),menu=q('.menu'),stops=[...document.querySelectorAll('section')],path=q('#route')
+const deck=q('.deck'),photos=[...deck.children],labels=[...q('.choices').children],motion=matchMedia('(prefers-reduced-motion: no-preference)')
+let selected=0,swipeStart=null,skipClick=0
+function flip(next){
+ if(next===selected)return
+ const outgoing=photos[selected]
+ selected=next
+ photos.forEach((photo,i)=>{
+ photo.getAnimations().forEach(a=>a.cancel())
+ photo.classList.toggle('front',next===i)
+ photo.ariaLabel=next===0?'Show basketball photo':'Show travel photo'
+ labels[i].setAttribute('aria-pressed',i===next)
+ })
+ if(motion.matches)outgoing.animate([
+ {transform:'translate(-10%,3%) rotate(-6deg)',zIndex:3},
+ {transform:'translate(-48%,-9%) rotate(-19deg) scale(1.04)',zIndex:3,offset:.43},
+ {transform:'translate(-48%,-9%) rotate(-19deg) scale(1.04)',zIndex:1,offset:.44},
+ {transform:'translate(21%,-4%) rotate(12deg) scale(.94)',zIndex:1}
+ ],{duration:630,easing:'ease-in-out'})
+}
+labels.forEach((b,i)=>b.onclick=()=>flip(i))
+photos.forEach(b=>b.onclick=()=>{if(performance.now()>skipClick)flip(1-selected)})
+deck.onpointerdown=e=>{swipeStart=e.clientX;e.target.setPointerCapture(e.pointerId)}
+deck.onpointercancel=()=>swipeStart=null
+deck.onpointerup=e=>{if(swipeStart!==null&&Math.abs(swipeStart-e.clientX)>30){skipClick=performance.now()+350;flip(1-selected)}swipeStart=null}
+const prints=document.querySelectorAll('article img')
+function state(){btn.textContent=v.paused?'▶':'Ⅱ';btn.ariaLabel=(v.paused?'Play':'Pause')+' background'}
+v.onplay=v.onpause=state;btn.onclick=()=>v.paused?v.play():v.pause();state()
+v.muted=true;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(state)
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('show'));nav.onclick=()=>{nav.classList.remove('show');menu.setAttribute('aria-expanded','false')}
+function update(){
+let a=Math.min(1,scrollY/(innerHeight*.75)),s=document.body.style
+let phase=Math.max(-1,Math.min(1,(scrollY+innerHeight/2-deck.offsetHeight/2-stops[3].offsetTop-deck.offsetTop)/innerHeight))
+deck.style.setProperty('--drift',(-phase*48)+'px')
+deck.style.setProperty('--push',1.02+phase*.12)
+prints.forEach(img=>img.style.setProperty('--lift',Math.max(-28,Math.min(28,(img.offsetTop+img.closest('section').offsetTop-scrollY-innerHeight*.35)*.08))+'px'))
+let progress=Math.min(1,Math.max(0,scrollY/(document.documentElement.scrollHeight-innerHeight)))
+s.setProperty('--pan',(-.2*innerHeight*(.65*a+.35*progress))+'px')
+s.setProperty('--dim',a*.58);s.setProperty('--fade',a)
+let n=stops.findLastIndex(el=>el.offsetTop<=scrollY+innerHeight*.48)
+;[...nav.children].forEach((link,i)=>link.classList.toggle('active',i===n-1))
+let i=Math.max(1,stops.findLastIndex(el=>el.offsetTop<=scrollY)),f=Math.max(0,(scrollY-stops[i].offsetTop)/stops[i].offsetHeight)
+let pt=path.getPointAtLength(path.getTotalLength()*(i-1+f)/3)
+q('#dot').setAttribute('transform','translate('+pt.x+' '+pt.y+')')
+}
+onscroll=onresize=update;update()
+</script></html>
